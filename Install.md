@@ -15,3 +15,11 @@ require_once '[path-to-package-folder]/src/LicenseRequest.php';
 require_once '[path-to-package-folder]/src/Client.php';
 require_once '[path-to-package-folder]/src/Api.php';
 ```
+
+### Use statements
+To call to any endpoint, add the following `use` statements at the beginning of your file (after namespace):
+```php
+use LicenseKeys\Utility\Api;
+use LicenseKeys\Utility\Client;
+use LicenseKeys\Utility\LicenseRequest;
+```
