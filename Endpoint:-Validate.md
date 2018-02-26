@@ -2,7 +2,7 @@ API's validate endpoint will let you validate a license key activated.
 
 ## Call and parameters
 ```php
-$response = Api::validate($client, $getClosure, $setClosure);
+$isValid = Api::validate($client, $getClosure, $setClosure);
 ```
 
 ### Parameters
@@ -22,9 +22,9 @@ $response = Api::validate($client, $getClosure, $setClosure);
 The following example will show how to validate an activated license key and how to update its license string.
 
 ```php
-$response = Api::validate(
+$isValid = Api::validate(
     Client::instance(), // Client instance
-    function() use($licenseKey) {
+    function() {
 
         // ---------------------------------------------
         // Code here...
