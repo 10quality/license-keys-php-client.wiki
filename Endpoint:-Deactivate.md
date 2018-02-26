@@ -25,7 +25,7 @@ The following example will show how to deactivate a license key and how to delet
 ```php
 $response = Api::deactivate(
     Client::instance(), // Client instance
-    function() use($licenseKey) {
+    function() {
 
         // ---------------------------------------------
         // Code here...
