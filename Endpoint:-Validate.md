@@ -19,7 +19,7 @@ $response = Api::validate($client, $getClosure, $setClosure);
 
 ## Usage
 
-The following example will show how to activate a license key and how to store the activated license string.
+The following example will show how to validate an activated license key and how to update its license string.
 
 ```php
 $response = Api::validate(
