@@ -1,4 +1,4 @@
-API's validate endpoint will let you validate license key.
+API's validate endpoint will let you validate a license key activated.
 
 ## Call and parameters
 ```php
