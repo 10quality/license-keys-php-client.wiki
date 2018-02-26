@@ -4,5 +4,5 @@ License Keys API client Documentation.
 * [Install](https://github.com/10quality/license-keys-php-client/wiki/Install)
 * Endpoints
     * [Activate](https://github.com/10quality/license-keys-php-client/wiki/Endpoint:-Activate)
-    * Validate
+    * [Validate](ttps://github.com/10quality/license-keys-php-client/wiki/Endpoint:-Validate)
     * Deactivate
