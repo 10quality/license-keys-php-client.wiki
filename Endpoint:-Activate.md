@@ -54,7 +54,7 @@ $response = Api::activate(
 );
 ```
 
-Make sure to store the `$licenseString` in somewhere safe. Addd your encryption of choice if necessary.
+Make sure to store the `$licenseString` in somewhere safe. Add your encryption method of choice if necessary.
 
 ## Validation frequency
 
