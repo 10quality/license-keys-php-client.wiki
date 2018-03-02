@@ -11,6 +11,7 @@ $isValid = Api::validate($client, $getClosure, $setClosure);
 | *$client* | `Client` | An instance of the client. |
 | *$getClosure* | `Closure` | A function that should return an instance of `LicenseRequest`. |
 | *$setClosure* | `Closure` | A function used to save or store somewhere the activated license string. |
+| *$force* | `bool` | Force validation against API. Default: `false` |
 
 ### Response
 | Type | Description |
