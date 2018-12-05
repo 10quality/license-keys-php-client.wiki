@@ -157,7 +157,7 @@ function photomeme_deactivate() {
 
 With all the code above in place, now you have a small script that will cover all the functionality needed to integrate your product and the API.
 
-You can check the following [GIST](https://gist.github.com/amostajo/b0bd8794e4fe996ec8e3f6ee7d7e8799) that contains the fill script for you to copy as reference:
+You can check the following [GIST](https://gist.github.com/amostajo/b0bd8794e4fe996ec8e3f6ee7d7e8799) that contains the full script as reference:
 https://gist.github.com/amostajo/b0bd8794e4fe996ec8e3f6ee7d7e8799
 
 ## Step 5: Integration
