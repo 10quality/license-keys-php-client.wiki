@@ -24,7 +24,7 @@ If you are using this client on a wordpress product (such as a paid plugin or a 
 
 ### Without Wordpress
 
-For sake of this tutorial, we will create functions `update_option()` and `get_option()` to mimics Wordpress functionality:
+For sake of this tutorial, we will create functions `update_option()` and `get_option()` to mimic Wordpress functionality:
 ```php
 /**
  * Saves and updates the license string.
@@ -155,7 +155,7 @@ function photomeme_deactivate() {
 
 ## Step 4: The script
 
-Will all the code above in place, now you have a small script that will cover all the functionality needed to integrate your product and the API.
+With all the code above in place, now you have a small script that will cover all the functionality needed to integrate your product and the API.
 
 You can check the following [GIST](https://gist.github.com/amostajo/b0bd8794e4fe996ec8e3f6ee7d7e8799) that contains the fill script for you to copy as reference:
 https://gist.github.com/amostajo/b0bd8794e4fe996ec8e3f6ee7d7e8799
