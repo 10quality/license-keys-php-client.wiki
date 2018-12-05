@@ -119,7 +119,7 @@ The license string is updated every time there is a response from the API, overr
  * @return bool
  */
 function photomeme_is_valid() {
-    return = Api::validate(
+    return Api::validate(
         Client::instance(),
         function() {
             return new LicenseRequest( get_option( PHOTOMEME_OPTION_KEY) );
