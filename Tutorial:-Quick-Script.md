@@ -240,5 +240,7 @@ if ( empty( $license ) ) {
 }
 ```
 
+When the `$license` is decoded, an object will be generated with the data returned by the API's [response](https://www.10quality.com/docs/woocommerce-license-keys/api/endpoint-activation/#responses).
+
 ## STEP 7: Earn your sweet money
 Hope this helps. If you are not working with PHP, you can use the API using normal HTTP requests. Just let us know what are you using and I can provide you a code snippet, but the logic is the same, you need to understand those 3 states of the license key ACTIVATION, VALIDATION and DEACTIVATION.
