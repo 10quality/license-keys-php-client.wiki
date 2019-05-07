@@ -122,7 +122,7 @@ function photomeme_is_valid() {
     return Api::validate(
         Client::instance(),
         function() {
-            return new LicenseRequest( get_option( PHOTOMEME_OPTION_KEY) );
+            return new LicenseRequest( get_option( PHOTOMEME_OPTION_KEY ) );
         },
         function( $license ) {
            update_option( PHOTOMEME_OPTION_KEY, $license );
@@ -208,5 +208,37 @@ if ( photomeme_deactivate() ) {
 }
 ```
 
-## STEP 6: Earn your sweet money
+## STEP 6: Displaying license information and an activation form
+
+You will need to check if there is a license saved in the system to determine whether or not to display an activation form or a deactivation button.
+
+To do this, first, you will need to retrieve the license string:
+```php
+$license = get_option( PHOTOMEME_OPTION_KEY );
+```
+
+If license string is empty, then product has not been activated, else there is activation information in the license.
+
+```php
+if ( empty( $license ) ) {
+
+    // DISPLAY: ACTIVATION FORM HERE
+
+} else {
+
+    // Decode the license
+    $license = json_decode( $license );
+
+    // DISPLAY: ACTIVATION INFORMATION
+    echo $license->activation_id; // Activation id
+    echo date( get_option( 'date_format' ), $license->activation_id ); // Activation date
+    if ( $license->expire ) {
+        echo $license->expire_date;
+    }
+
+    // DISPLAY: DEACTIVATION BUTTON HERE
+}
+```
+
+## STEP 7: Earn your sweet money
 Hope this helps. If you are not working with PHP, you can use the API using normal HTTP requests. Just let us know what are you using and I can provide you a code snippet, but the logic is the same, you need to understand those 3 states of the license key ACTIVATION, VALIDATION and DEACTIVATION.
