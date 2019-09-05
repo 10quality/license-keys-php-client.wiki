@@ -131,6 +131,22 @@ function photomeme_is_valid() {
 }
 ```
 
+**NOTE:** The example above will call your API's validate endpoint, performing a cross-server validation. If you wish to do a soft validation (not against your API, just validate the activated license string) use this function code instead:
+
+```php
+/**
+ * Returns true or false.
+ * @return bool
+ */
+function photomeme_is_valid() {
+    return Api::softValidate(
+        function() {
+            return new LicenseRequest( get_option( PHOTOMEME_OPTION_KEY ) );
+        }
+    );
+}
+```
+
 ### Deactivate method
 
 ```php
