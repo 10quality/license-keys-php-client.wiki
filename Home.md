@@ -2,7 +2,7 @@ License Keys API client Documentation.
 
 # Content
 * [Install](https://github.com/10quality/license-keys-php-client/wiki/Install)
-* Endpoints methods
+* Endpoint methods
     * [Activate](https://github.com/10quality/license-keys-php-client/wiki/Endpoint:-Activate)
     * [Validate](https://github.com/10quality/license-keys-php-client/wiki/Endpoint:-Validate)
     * [Deactivate](https://github.com/10quality/license-keys-php-client/wiki/Endpoint:-Deactivate)
