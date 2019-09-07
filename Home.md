@@ -8,5 +8,6 @@ License Keys API client Documentation.
     * [Deactivate](https://github.com/10quality/license-keys-php-client/wiki/Endpoint:-Deactivate)
 * Methods
     * [Soft Validation](https://github.com/10quality/license-keys-php-client/wiki/Method:-Soft-Validate)
+    * [Check](https://github.com/10quality/license-keys-php-client/wiki/Method:-Check)
 * Tutorials
     * [Quick Script](https://github.com/10quality/license-keys-php-client/wiki/Tutorial:-Quick-Script)
