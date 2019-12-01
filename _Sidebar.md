@@ -6,5 +6,6 @@
 * Additional Methods
     * [Soft Validation](https://github.com/10quality/license-keys-php-client/wiki/Method:-Soft-Validate)
     * [Check](https://github.com/10quality/license-keys-php-client/wiki/Method:-Check)
+* [Events](https://github.com/10quality/license-keys-php-client/wiki/Events)
 * Tutorials
     * [Quick Script](https://github.com/10quality/license-keys-php-client/wiki/Tutorial:-Quick-Script)
