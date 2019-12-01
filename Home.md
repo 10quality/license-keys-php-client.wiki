@@ -1,5 +1,7 @@
 License Keys API client Documentation.
 
+PHP Client Library for the **[License Keys for WooCommerce](https://wordpress.org/plugins/woo-license-keys/)** plugin.
+
 # Content
 * [Install](https://github.com/10quality/license-keys-php-client/wiki/Install)
 * Endpoint methods
@@ -9,5 +11,6 @@ License Keys API client Documentation.
 * Additional Methods
     * [Soft Validation](https://github.com/10quality/license-keys-php-client/wiki/Method:-Soft-Validate)
     * [Check](https://github.com/10quality/license-keys-php-client/wiki/Method:-Check)
+* [Events](https://github.com/10quality/license-keys-php-client/wiki/Events)
 * Tutorials
     * [Quick Script](https://github.com/10quality/license-keys-php-client/wiki/Tutorial:-Quick-Script)
