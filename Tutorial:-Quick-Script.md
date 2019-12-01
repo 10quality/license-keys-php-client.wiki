@@ -1,6 +1,8 @@
 # Quick Script
 
-Small tutorial that will explain how to integrate the client with your PHP product. Make sure to the [install](https://github.com/10quality/license-keys-php-client/wiki/Install) the client before the step 1. 
+Small tutorial that will explain how to integrate the client with your PHP product. Make sure to the [install](https://github.com/10quality/license-keys-php-client/wiki/Install) the client before the step 1.
+
+*NOTE:* This script uses "**WP Ajax**" as API handler. To change the handler [read this article](https://github.com/10quality/license-keys-php-client/wiki/Endpoint:-Activate#api-handlers).
 
 ## STEP 1: Referencing the client
 
