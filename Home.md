@@ -12,5 +12,6 @@ PHP Client Library for the **[License Keys for WooCommerce](https://wordpress.or
     * [Soft Validation](https://github.com/10quality/license-keys-php-client/wiki/Method:-Soft-Validate)
     * [Check](https://github.com/10quality/license-keys-php-client/wiki/Method:-Check)
 * [Events](https://github.com/10quality/license-keys-php-client/wiki/Events)
+* [Cookies](https://github.com/10quality/license-keys-php-client/wiki/Cookies)
 * Tutorials
     * [Quick Script](https://github.com/10quality/license-keys-php-client/wiki/Tutorial:-Quick-Script)
