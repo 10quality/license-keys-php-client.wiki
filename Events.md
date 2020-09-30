@@ -33,4 +33,5 @@ $response = Api::activate(
 | `endpoint` | `string` *$endpoint*, `string` *$url* | Triggered after the API has indentified the endpoint to use and has built the request url. |
 | `request` | `mixed` *$request* | Triggered before the request is sent. Gives request data as parameter. |
 | `response` | `mixed` *$response* | Triggered before a response has been received. Gives raw response data as parameter. |
+| `headers` | `array` *$headers* | Triggered before headers have been parsed and set. Returns HTTP ready headers. |
 
